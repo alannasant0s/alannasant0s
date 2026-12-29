@@ -1,6 +1,6 @@
 Desenvolvo sistemas em Python e Django para automatizar processos financeiros e administrativos.
 
-Hoje trabalho em um ERP com pagamentos por CNAB 240, conciliação bancária, leitura de boletos e módulos de RH e saúde. O código é privado, mas o **concilia**, logo abaixo, mostra em dados fictícios como resolvo a parte da conciliação.
+Hoje desenvolvo um ERP próprio, com pagamentos por CNAB 240, conciliação bancária, leitura de boletos e módulos de RH e saúde. O código é privado, mas o **concilia**, logo abaixo, mostra em dados fictícios como resolvo a parte da conciliação.
 
 Também faço residência em projeto físico de chips no CI Expert (UFCG) e curso Ciência da Computação.
 
@@ -11,10 +11,10 @@ Também faço residência em projeto físico de chips no CI Expert (UFCG) e curs
 Compara os boletos pagos pelo banco com as contas a pagar e separa o que não bate para uma pessoa revisar. A conciliação é feita por regras. A IA só sugere a categoria contábil.
 
 - 509 de 510 casos iguais ao gabarito, em base fictícia, e nenhum pagamento conciliado por engano
-- 190 funções de teste, executadas no GitHub Actions a cada push
+- 332 testes automatizados, executados a cada push
 - Python, Django, PostgreSQL, Docker, Tesseract e Gemini
 
-[![Painel do concilia, com casos conciliados, pendentes e divergências](https://raw.githubusercontent.com/alannasant0s/concilia/main/docs/imagens/painel.png)](https://github.com/alannasant0s/concilia)
+[![Painel do concilia: 412 casos conciliados, 26 pendentes e 72 divergências](painel.png)](https://github.com/alannasant0s/concilia)
 
 ### [cv32e40p-asic-flow](https://github.com/alannasant0s/cv32e40p-asic-flow)
 
