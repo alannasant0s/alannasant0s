@@ -29,6 +29,4 @@ Implementação física de um processador RISC-V em 32 nm, a 125 MHz, com Synops
 
 ## Contato
 
-Moro em Campina Grande (PB) e procuro vaga remota em desenvolvimento Python, dados ou automação.
-
 [LinkedIn](https://www.linkedin.com/in/alanna-sant0s/)
