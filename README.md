@@ -1,5 +1,5 @@
 Desenvolvedora Python focada em sistemas backend, automação de processos e dados.
-Concluí Ciência de Dados, curso Ciência da Computação e actúo como residente em projeto físico de chips no CI Expert (UFCG).
+Concluí Ciência de Dados, curso Ciência da Computação e sou residente em projeto físico de chips no CI Expert (UFCG).
 
 ### Projetos em destaque
 * **[concilia](https://github.com/alannasant0s/concilia):** conciliação de boletos (PDF/OCR) com retorno bancário CNAB 240 por regras determinísticas, usando IA para sugestão de categoria com revisão humana nos casos duvidosos.
