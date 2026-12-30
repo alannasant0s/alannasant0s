@@ -7,13 +7,6 @@ Desenvolvedora Python, com foco em sistemas web, dados e automação. Residente 
 
 **Ferramentas:** Python, Django, PostgreSQL, SQL, Docker, Aws, Gcp, Git, Power BI, Tcl
 
-## Ferramentas
-
-**Sistemas:** Python, Django, PostgreSQL, Docker, Git, GitHub Actions  
-**Dados:** SQL, Power BI, DAX  
-**IA e leitura de documentos:** Gemini API, AWS Textract, Tesseract, Claude Code  
-**Chips:** Tcl, Fusion Compiler, Formality, VCS
-
 ## Contato
 
 [LinkedIn](https://www.linkedin.com/in/alanna-sant0s/)
