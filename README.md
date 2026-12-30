@@ -1,24 +1,11 @@
-Desenvolvo sistemas em Python e Django para automatizar processos financeiros e administrativos.
+Desenvolvedora Python, com foco em sistemas web, dados e automação. Residente em projeto físico de chips no CI Expert (UFCG) e estudante de Ciência da Computação.
 
-Hoje desenvolvo um ERP próprio, com pagamentos por CNAB 240, conciliação bancária, leitura de boletos e módulos de RH e saúde. O código é privado, mas o **concilia**, logo abaixo, mostra em dados fictícios como resolvo a parte da conciliação.
+**Projetos**
 
-Também faço residência em projeto físico de chips no CI Expert (UFCG) e curso Ciência da Computação.
+- [cv32e40p-asic-flow](https://github.com/alannasant0s/cv32e40p-asic-flow): implementação física de um processador RISC-V em 32 nm, com Synopsys Fusion Compiler
+- [concilia](https://github.com/alannasant0s/concilia): sistema web que lê boletos por OCR, compara com o retorno do banco e usa IA para sugerir a categoria
 
-## Projetos
-
-### [concilia](https://github.com/alannasant0s/concilia)
-
-Compara os boletos pagos pelo banco com as contas a pagar e separa o que não bate para uma pessoa revisar. A conciliação é feita por regras. A IA só sugere a categoria contábil.
-
-- 509 de 510 casos iguais ao gabarito, em base fictícia, e nenhum pagamento conciliado por engano
-- 332 testes automatizados, executados a cada push
-- Python, Django, PostgreSQL, Docker, Tesseract e Gemini
-
-[![Painel do concilia: 412 casos conciliados, 26 pendentes e 72 divergências](painel.png)](https://github.com/alannasant0s/concilia)
-
-### [cv32e40p-asic-flow](https://github.com/alannasant0s/cv32e40p-asic-flow)
-
-Implementação física de um processador RISC-V em 32 nm, a 125 MHz, com Synopsys Fusion Compiler. Projeto em dupla com [Apolonio Neto](https://github.com/apolonioneto), em andamento: já rodamos da síntese à árvore de clock, e o próximo passo é o roteamento.
+**Ferramentas:** Python, Django, PostgreSQL, SQL, Docker, Aws, Gcp, Git, Power BI, Tcl
 
 ## Ferramentas
 
