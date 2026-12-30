@@ -1,4 +1,4 @@
-Desenvolvedora Python, com foco em sistemas web, dados e automação. Residente em projeto físico de chips no CI Expert (UFCG) e estudante de Ciência da Computação.
+Desenvolvedora Python, com foco em sistemas web, dados e automação. Formada em Ciência de Dados, estudante de Ciência da Computação e residente em projeto físico de chips no CI Expert (UFCG).
 
 **Projetos**
 
